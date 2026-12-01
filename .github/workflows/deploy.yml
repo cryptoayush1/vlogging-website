@@ -17,4 +17,3 @@ jobs:
           server: 217.21.91.130
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: ./public_html/
