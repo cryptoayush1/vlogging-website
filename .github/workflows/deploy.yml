@@ -17,5 +17,4 @@ jobs:
           server: 217.21.91.130
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          # Optional: set the target folder if your FTP root is not the target folder
-          # server-dir: ./wp-content/themes/your-theme/
+          server-dir: ./public_html/
